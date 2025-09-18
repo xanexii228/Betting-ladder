@@ -1,0 +1,214 @@
+body{
+    background-color: #090f1e;
+    
+}
+a{
+    text-decoration: none; 
+    color: white;
+}
+html{
+    scroll-behavior: smooth;
+    
+}
+
+.laderka{
+    margin-left: 0px;
+    padding-left:660px;
+    padding-right: 330px;
+    max-width: 1900px;
+}
+
+/* Стили кнопки */
+.iksweb{
+    display: inline-block;
+    cursor: pointer;
+    font-size:15px;
+    font-weight: bold;
+    text-decoration:none;
+   /* font-family: 'Arial Black', Gadget, sans-serif;*/
+    font-family: "Jost", italic;
+  font-weight: bold;
+  font-style: italic;
+    padding:10px 25px;
+    color:white;
+    font-size: 20px;
+    background: linear-gradient(90deg, rgba(143,74,245,1) 0%, rgba(97,40,252,1) 80%);
+    border-radius:60px;
+    border: 0px solid white;
+    opacity: 0.9;
+        }
+.iksweb:hover{
+    opacity: 1;
+    transition: all 0.6s ease;
+}
+
+h1{
+    font-size: 40px;
+    font-family: "Jost", sans-serif;
+      font-weight: bold;
+      font-style: normal;
+    color: white;
+    padding: 5px;
+    text-align: center;
+}
+p{
+    font-size: 40px;
+    font-family: "Jost", sans-serif;
+      font-weight: bolder;
+      font-style: normal;
+    margin-left: 18%;
+    color: white;
+    padding: 0px;
+}
+#output{
+    margin-left: 12%;
+    margin-top: 0px;
+    border: 2px solid black;
+    max-width: 800px;
+    min-height: 600px;
+    border-radius: 50px;
+    background-color: white;
+    padding: 10px;
+    z-index: -1;
+    text-align: left;
+}
+.inputs{
+    margin-left: 0;
+    border-radius: 30px;
+    background-color: #201940;
+    text-align: center;
+    width: 1100px;
+    min-height: 800px;
+    padding: 100px;
+}
+.line {
+    margin-left: 500px 0;
+    padding: 5px;
+    font-size: 40px;
+    font-family: "Jost", sans-serif;
+      font-weight: bold;
+      font-style: normal;
+    color:black;
+    z-index: 2;
+}
+.result {
+    font-weight: bold;
+    color: green;
+    font-size: 40px;
+    font-family: "Jost", sans-serif;
+      font-weight: bold;
+      font-style: italic;
+}
+input{
+    font-family: "Jost", sans-serif;
+      font-weight: bold;
+      font-style: normal;
+    width: 200px;
+    height: 30px;
+    border-radius: 30px;
+    border: 2px solid white;
+    padding: 5px;
+}
+button{
+    background-color: white;
+    border-color: white;
+}
+.vivod-slovo{
+    font-size: 40px;
+    font-family: "Jost", sans-serif;
+      font-weight: bolder;
+      font-style: normal;
+    margin-left: 0%;
+}
+.top{
+    margin-top: 20px;
+    background-color: #1e273f;
+    border-radius: 50px;
+    width: 1300px;
+    text-align: center;
+    margin-left: 0px;
+
+}
+#bottom{
+    width: 10px;
+    height: 10px;
+}
+#calc{
+    display: inline-block;
+    cursor: pointer;
+    font-size:25px;
+    font-weight: bold;
+    text-decoration:none;
+   /* font-family: 'Arial Black', Gadget, sans-serif;*/
+    font-family: "Jost", italic;
+  font-weight: bold;
+  font-style: italic;
+    padding:10px 35px;
+    color:white;
+    background: linear-gradient(90deg, rgba(143,74,245,1) 0%, rgba(97,40,252,1) 80%);
+    border-radius:60px;
+    border: 0px solid white;
+    position: fixed;
+    margin-top: -1000px;
+    margin-left: 350px;
+}
+#lader{
+    display: none;
+    cursor: pointer;
+    font-size:25px;
+    font-weight: bold;
+    text-decoration:none;
+   /* font-family: 'Arial Black', Gadget, sans-serif;*/
+    font-family: "Jost", italic;
+  font-weight: bold;
+  font-style: italic;
+    padding:10px 60px;
+    color:white;
+    background: linear-gradient(90deg, rgba(143,74,245,1) 0%, rgba(97,40,252,1) 80%);
+    border-radius:60px;
+    border: 0px solid white;
+    position: fixed;
+    margin-top: -900px;
+    margin-left: 350px;
+}
+
+
+
+.calculator {
+    /* включаем гибкую вёрстку */
+    display: flex;
+    /* выравниваем контейнер по вертикали */
+    align-items: center;
+    /* выравниваем элементы внутри контейнера по центру */
+    justify-content: center;
+    /* высота контейнера — 100% видимой высоты экрана */
+    height: 20vh;
+    /* ширина контейнера — 100% видимой ширины экрана*/
+  
+    width: 20vw;
+  }
+
+#calculator{
+    #container {
+        /* ширина 200 пикселей */
+        width: 1000px;
+        /* отступы вокруг элементов контейнера */
+        padding: 8px 8px 20px 8px;
+        /* внешние отступы */
+        margin: 20px auto;
+        /* фоновый цвет калькулятора */
+        background-color: #ABABAB;
+        /* радиус скругления углов */
+        border-radius: 4px;
+        /* толщина и цвет верхней границы */
+        border-top: 2px solid #FFF;
+        /* толщина и цвет правой границы */
+        border-right: 2px solid #FFF;
+        /* толщина и цвет нижней границы */
+        border-bottom: 2px solid #C1C1C1;
+        /* толщина и цвет левой границы */
+        border-left: 2px solid #C1C1C1;
+        /* тень от калькулятора */
+        box-shadow: -3px 3px 7px rgba(0, 0, 0, .6), inset -100px 0px 100px rgba(255, 255, 255, .5);
+      }
+}
