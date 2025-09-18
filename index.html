@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Калькулятор лесенки</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<script src="./script.js"></script>
+<link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<div id="laderka" class="laderka">
+    <div id="all">
+    <div class="top"><h1>Введите количество строк, стартовое число и коэффициент прогрессии:</h1></div>
+    <div id="inputs" class="inputs">
+        <input type="number" id="numberInput" placeholder="Количество ступеней" />
+        <input type="number" id="startInput" placeholder="Стартовый банк" />
+        <input type="number" id="ratioInput" placeholder="Коэффициент" />
+        <button class="iksweb" onclick="createLines()"><a href="#bottom">Создать лесенку</a></button>
+        <div class="vivod-div"><p class="vivod-slovo">Вывод</p></div>
+        <div id="output"></div>
+        
+        </div>
+        <div id="bottom"></div>
+    </div>
+</div>
+
+   <button id="lader" onclick="displayLader()">Лесенка</button>
+</body>
+</html>
